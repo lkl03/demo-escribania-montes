@@ -1,2 +1,7 @@
-# demo-escribania-montes
-Demo web para Escribanía Montes — diseñada por eterlab.
+# Escribanía Montes
+
+Sitio web demo diseñado por [eterlab.](https://eterlab.co)
+
+## Editar
+
+Modificá `index.html` para personalizar el sitio.
